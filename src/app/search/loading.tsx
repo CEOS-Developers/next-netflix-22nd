@@ -1,0 +1,16 @@
+import { SearchListSkeleton } from '@/components/search/skeletons/SearchListSkeleton';
+
+export default function Loading() {
+  return (
+    <div className="flex h-screen flex-col">
+      <div className="top-0 flex-shrink-0">
+        <div>
+          <div className="text-title3-sb my-[15px] text-white"></div>
+        </div>
+      </div>
+      <div className="flex-1 overflow-y-auto pb-17">
+        <SearchListSkeleton />
+      </div>
+    </div>
+  );
+}

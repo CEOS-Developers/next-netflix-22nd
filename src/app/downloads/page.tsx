@@ -1,0 +1,5 @@
+'use client';
+
+export default function Page() {
+  return <div className="flex min-h-screen items-center justify-center bg-black text-white">Downloads 페이지</div>;
+}
